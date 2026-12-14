@@ -1,5 +1,5 @@
 ---
-name: file-organizer
+name: file-cleanup
 description: 用于本地文件和文件夹的分析、分类、整理及归档。当用户提出文件整理、目录优化或文件分类需求时使用。
 ---
 
